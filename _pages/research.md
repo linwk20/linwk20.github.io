@@ -35,7 +35,7 @@ Building efficient AR/VR systems through joint optimization across rendering alg
 <details class="pub-details">
 <summary>Related publications</summary>
 <ul class="pub-list">
-  <li class="pub-entry"><span class="pub-entry-venue">arXiv 2026</span><span class="pub-entry-title"><a href="https://arxiv.org/abs/2610.20254">GLoD-LVSM: Learning Geometry-Grounded Continuous-LoD Scene Representations for Large View Synthesis Models</a></span></li>
+  <li class="pub-entry"><span class="pub-entry-venue">ICLR 2027</span><span class="pub-entry-title"><a href="https://arxiv.org/abs/2610.20254">GLoD-LVSM: Learning Geometry-Grounded Continuous-LoD Scene Representations for Large View Synthesis Models</a></span></li>
   <li class="pub-entry"><span class="pub-entry-venue">SIGGRAPH Asia 2026</span><span class="pub-entry-title"><a href="https://horizon-lab.org/controlgs/">ControlGS: Conditioning Neural Gaussians for Downstream-Processing-Aware XR Rendering</a></span></li>
   <li class="pub-entry"><span class="pub-entry-venue">arXiv 2026</span><span class="pub-entry-title"><a href="https://arxiv.org/abs/2608.17969">MetaSapiens v2: Advancing Real-Time Foveated Neural Rendering via Foveation-Aware Pruning and Stereo Warping</a></span></li>
   <li class="pub-entry"><span class="pub-entry-venue">TVCG 2026</span><span class="pub-entry-title"><a href="https://horizon-lab.org/lowpowar/">LowPowAR: Power-Constrained Tone Mapping for Augmented Reality</a></span></li>
@@ -78,12 +78,12 @@ Developing artificial intelligence across generative and multimodal learning, em
 <details class="pub-details">
 <summary>Related publications</summary>
 <ul class="pub-list">
+  <li class="pub-entry"><span class="pub-entry-venue">AAAI 2027</span><span class="pub-entry-title"><a href="https://arxiv.org/abs/2605.00356">MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents</a></span></li>
   <li class="pub-entry"><span class="pub-entry-venue">ECCV 2026</span><span class="pub-entry-title"><a href="https://arxiv.org/abs/2509.21541">ControlHair: Synergizing Physics Simulator and Video Diffusion for Controllable Dynamic Hair Rendering</a></span></li>
   <li class="pub-entry"><span class="pub-entry-venue">NeurIPS 2026</span><span class="pub-entry-title"><a href="https://zhaosheng-thu.github.io/gazeflow/">GazeFlow: From Human Gaze Behavior to Generative Egocentric Gaze Prediction</a></span></li>
   <li class="pub-entry"><span class="pub-entry-venue">NeurIPS 2026</span><span class="pub-entry-title"><a href="https://arxiv.org/abs/2609.38487">Multidimensional Observer Model and Perceptual Dimensions of Human Image Quality Assessment</a></span></li>
   <li class="pub-entry"><span class="pub-entry-venue">ACM MM 2026</span><span class="pub-entry-title"><a href="https://arxiv.org/abs/2608.10316">UniMod: Enhancing Multi-Modal Medical Diagnosis through Cross-Modality and Within-Modality Alignment</a></span></li>
-  <li class="pub-entry"><span class="pub-entry-venue">EMNLP 2026</span><span class="pub-entry-title"><a href="https://arxiv.org/abs/2609.09395">The Menu Is an Execution Prior: State-Path Tool Menus for Online Agents</a></span></li>
-  <li class="pub-entry"><span class="pub-entry-venue">arXiv 2026</span><span class="pub-entry-title"><a href="https://arxiv.org/abs/2605.00356">MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents</a></span></li>
+  <li class="pub-entry"><span class="pub-entry-venue">EMNLP Main 2026</span><span class="pub-entry-title"><a href="https://arxiv.org/abs/2609.09395">The Menu Is an Execution Prior: State-Path Tool Menus for Online Agents</a></span></li>
   <li class="pub-entry"><span class="pub-entry-venue">arXiv 2026</span><span class="pub-entry-title"><a href="https://arxiv.org/abs/2604.16824">SafeDream: Safety World Model for Proactive Early Jailbreak Detection</a></span></li>
   <li class="pub-entry"><span class="pub-entry-venue">IROS 2024</span><span class="pub-entry-title"><a href="/assets/pdf/iros24.pdf">OW3Det: Toward Open-World 3D Object Detection for Autonomous Driving</a></span></li>
   <li class="pub-entry"><span class="pub-entry-venue">ROMAN 2023</span><span class="pub-entry-title">Learning Clear Class Separation for Open-set 3D Detector in Autonomous Vehicle via Selective Forgetting</span></li>

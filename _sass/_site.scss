@@ -568,6 +568,13 @@ body > .container[role="main"] {
       @include prose-link;
     }
 
+    .honor-icon {
+      width: 1.2em;
+      height: 1.2em;
+      margin-right: 0.25em;
+      vertical-align: -0.22em;
+    }
+
     // Small emblem in front of an institution's name.
     .org-logo {
       display: inline-block;

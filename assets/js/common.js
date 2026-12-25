@@ -1,4 +1,13 @@
 $(document).ready(function () {
+  function showResearchPublications() {
+    const list = document.querySelector(".research-area h2:target")?.closest(".research-area").querySelector("details.pub-details");
+    if (list) list.open = true;
+  }
+  if (document.querySelector(".research-area")) {
+    showResearchPublications();
+    window.addEventListener("hashchange", showResearchPublications);
+  }
+
   // add toggle functionality to abstract, award and bibtex buttons
   // (each toggle sits one level below the entry body that holds the hidden blocks)
   $("a.abstract, button.abstract").click(function () {
