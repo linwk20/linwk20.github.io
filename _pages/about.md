@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Efficient Neural Rendering and AI System
+subtitle: Efficient Neural Rendering and Agentic System
 
 profile:
   align: right
