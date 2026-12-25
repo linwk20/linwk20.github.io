@@ -143,7 +143,7 @@ ninja.data = [{
           section: "News",},{id: "news-one-paper-accepted-to-aaai-2027",
           title: 'One paper accepted to AAAI 2027.',
           description: "",
-          section: "News",},{id: "news-one-paper-accepted-to-iclr-2027",
-          title: 'One paper accepted to ICLR 2027.',
+          section: "News",},{id: "news-my-meta-research-project-glod-lvsm-is-accepted-to-iclr-2027-see-you-in-san-francisco",
+          title: 'My Meta research project, GLoD-LVSM, is accepted to ICLR 2027. See you in...',
           description: "",
           section: "News",},];
