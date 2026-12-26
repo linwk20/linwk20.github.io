@@ -34,7 +34,7 @@ latest_posts:
     <strong>Research.</strong> My current research focuses on <em>Efficient Neural Rendering</em> and <em>Agentic Systems</em>. My publications span <a href="{{ '/research/' | relative_url }}#research-arvr">AR/VR systems</a>, <a href="{{ '/research/' | relative_url }}#research-ai">AI systems</a>, and <a href="{{ '/research/' | relative_url }}#research-imaging">imaging systems</a>.
   </p>
   <p>
-    In neural rendering, I propose and evaluate ways to reduce computation and power consumption in real-time Gaussian splatting and Transformer-based view synthesis. In agentic systems, I study how agents retrieve relevant memories and select tools as a task unfolds. I’m particularly interested in applying these capabilities to scientific discovery.
+    I propose and evaluate methods for efficient (by reducing computation and power consumption) Gaussian splatting and Transformer-based rendering (e.g., LVSM, video diffusion). I’m interested in how agents can develop multimodal intelligence through recursive self-improvement (RSI) and how RSI and automated research can accelerate scientific discovery.
   </p>
 </div>
 
