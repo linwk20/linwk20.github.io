@@ -2318,3 +2318,37 @@ table.table {
   }
 
 }
+
+.home-hero sup.lead-paper {
+  position: static;
+  vertical-align: super;
+  font-size: .76em;
+  line-height: 0;
+  margin-left: .06em;
+}
+.home-hero .research-picks {
+  margin: .5rem 0 0;
+  padding-left: 1.25rem;
+  list-style: disc outside;
+  color: var(--ink);
+  font-size: .96rem;
+  line-height: 1.75;
+}
+.home-hero .research-picks li + li { margin-top: .45rem; }
+.home-hero .research-picks strong { font-weight: 600; }
+.home-hero .research-picks a {
+  font-size: .92rem;
+  line-height: 1.75;
+  white-space: nowrap;
+  color: var(--ink-2);
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: .2em;
+}
+.home-hero .research-picks a:hover, .home-hero .research-picks a:focus-visible {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+@media (max-width: 600px) {
+  .home-hero .research-picks a { line-height: 2.05; }
+}
